@@ -1,6 +1,6 @@
 # Acoustic signal preprocessing at SteadyBeat
 
-I was a technical intern at SteadyBeat Technology in Taiwan from June to August 2025. My work focused on the quality of the acoustic recordings that fed a chip-based machine-learning pipeline.
+I was a technical intern at SteadyBeat Technology in Taiwan from July to August 2025. My work focused on the quality of the acoustic recordings that fed a chip-based machine-learning pipeline.
 
 ## My contribution
 
